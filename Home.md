@@ -3,7 +3,7 @@ Add fields with
 
 
 
-$form->addField($name, $label, $type, $defaultValue, $icon, $placeholder, $required);
+    $form->addField($name, $label, $type, $defaultValue, $icon, $placeholder, $required);
 
 
 
