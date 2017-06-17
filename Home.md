@@ -1,5 +1,7 @@
 Welcome to the btrpsForms wiki!
 
+First include the _forms.php_ file.
+
 Create class:
 
    `$form = new BtrpsForm($sendBtnText)`
