@@ -1,5 +1,11 @@
 Welcome to the btrpsForms wiki!
-Add fields with 
+
+Create class:
+
+   `$form = new BtrpsForm($sendBtnText)`
+
+
+Add fields:
 
 
 
