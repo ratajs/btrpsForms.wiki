@@ -11,7 +11,7 @@ Add fields:
 
 
 
-    `$form->addField($name, $label, $type, $defaultValue = NULL, $placeholder = NULL, $required = false, $autocomplete = true);`
+    `$form->addField($name, $label, $type, $defaultValue = "", $placeholder = "", $required = false, $autocomplete = true);`
 
 
 
