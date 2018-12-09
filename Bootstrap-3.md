@@ -1,6 +1,6 @@
 Welcome to the btrpsForms wiki!
 
-First include the _forms.php_ file.
+First include the _forms_BT3.php_ file.
 
 Create class:
 
