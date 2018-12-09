@@ -16,3 +16,10 @@ Add fields:
 Available flags:
 * BtrpsForm::REQUIRED
 * BtrpsForm::AUTOCOMPLETE
+
+
+In case of type of **radio** or **select** type, write array of options, where key is value to send and value is label, instead of **defaultValue**.
+
+Where all fields you want are added, print them with:
+   `print $form;` or `<?=$form ?>`
+
